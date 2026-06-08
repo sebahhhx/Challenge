@@ -1,0 +1,16 @@
+# Dependencias del proyecto (versiones fijas para reproducibilidad).
+# Instalacion:  pip install -r requirements.txt
+#
+# Parte 1 - Clasificacion: pandas, numpy, scikit-learn, matplotlib, joblib
+# Parte 2 - Optimizacion exacta (MILP): pulp (incluye el solver CBC)
+# Parte 3 - Metaheuristica: solo numpy/pandas (sin dependencias extra)
+
+
+pandas==2.2.3
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.9
+pulp==3.3.2
+joblib==1.5.3
+scipy==1.15.3
+jupyter
